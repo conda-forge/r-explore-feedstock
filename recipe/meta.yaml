@@ -3,7 +3,7 @@
 
 package:
   name: r-explore
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4c8afff94edaac67cea3da2d0c5e197780fc33a2e8d9b6932d0894efa3c0db5c
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
